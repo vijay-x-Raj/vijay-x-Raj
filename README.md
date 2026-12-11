@@ -7,7 +7,6 @@
 <sub>Computer Science Student • Building AI - Enabled Applications</sub>
 
 </div>
-
 <br/>
 
 <div align="center">
