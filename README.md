@@ -62,32 +62,26 @@ Interactive simulation modelling free-space allocation, directory trees, and cra
 
 ### Stack
 
-<br />
-
 <sub>**LANGUAGES**</sub><br />
-![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=4B8BBE)
-![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=4B9EFF)
+![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=for-the-badge&logo=cplusplus&logoColor=60A5FA)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=699ECA)
-
-<br />
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=7DD3FC)
 
 <sub>**DATA &amp; ML**</sub><br />
-![Polars](https://img.shields.io/badge/Polars-18181b?style=for-the-badge&logo=polars&logoColor=E5A93C)
+![Polars](https://img.shields.io/badge/Polars-18181b?style=for-the-badge&logo=polars&logoColor=38BDF8)
 ![DuckDB](https://img.shields.io/badge/DuckDB-18181b?style=for-the-badge&logo=duckdb&logoColor=FFF000)
 ![Apache Arrow](https://img.shields.io/badge/Apache_Arrow-18181b?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-18181b?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-18181b?style=for-the-badge&logo=scikitlearn&logoColor=FF9F43)
 ![LightGBM](https://img.shields.io/badge/LightGBM-18181b?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-18181b?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-
-<br />
+![TensorFlow](https://img.shields.io/badge/TensorFlow-18181b?style=for-the-badge&logo=tensorflow&logoColor=FF8A00)
 
 <sub>**WEB &amp; INFRA**</sub><br />
 ![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=for-the-badge&logo=fastapi&logoColor=10B981)
 ![React](https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
-![Node.js](https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=nodedotjs&logoColor=83CD29)
 ![Docker](https://img.shields.io/badge/Docker-18181b?style=for-the-badge&logo=docker&logoColor=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=for-the-badge&logo=githubactions&logoColor=389BFF)
 ![Linux](https://img.shields.io/badge/Linux-18181b?style=for-the-badge&logo=linux&logoColor=FCC624)
