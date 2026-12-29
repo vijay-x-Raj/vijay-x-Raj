@@ -1,6 +1,6 @@
 <picture>
-  <img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg" />
+  <img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj" />
 </picture>
 
 <br/>
