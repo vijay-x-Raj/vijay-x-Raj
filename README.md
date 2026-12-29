@@ -18,8 +18,6 @@
 
 ### Selected Work
 
-<br />
-
 **[DataBench](https://github.com/vijay-x-Raj/DataBench)** &nbsp;·&nbsp; <sub>Local-first ML preprocessing workbench</sub><br />
 Lazy execution engine with SHA-256 caching, leakage validation, 95 ms Arrow IPC streaming across 1M+ rows, and deterministic Python/SQL export.<br />
 <sub>`TypeScript` &nbsp; `React` &nbsp; `Python` &nbsp; `Polars` &nbsp; `DuckDB` &nbsp; `Apache Arrow`</sub>
@@ -36,19 +34,10 @@ Document-linking backend achieving 5.8 s incremental indexing and sub-100 ms p95
 End-to-end scoring API over 590K+ transactions with 47.6% dimensionality reduction, 12.1 ms median inference latency, and TreeSHAP reason codes.<br />
 <sub>`Python` &nbsp; `FastAPI` &nbsp; `LightGBM` &nbsp; `Polars` &nbsp; `SHAP`</sub>
 
-<br />
-
-**[FS.io](https://github.com/vijay-x-Raj/FS.io)** &nbsp;·&nbsp; <sub>File-system &amp; fault-tolerance simulator</sub><br />
-Interactive simulation modelling free-space allocation, directory trees, and crash-recovery mechanics.<br />
-<sub>`TypeScript`</sub>
-
-<br />
 
 ---
 
 ### Open Source
-
-<br />
 
 | Repository | Pull Requests |
 | :--- | :--- |
