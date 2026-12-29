@@ -1,0 +1,6 @@
+vijay-x-Raj/
+├── assets/
+│   ├── name-dark.svg    # Transparent typewriter name (GitHub Dark)
+│   ├── name-light.svg   # Transparent typewriter name (GitHub Light)
+│   └── cli.svg          # Small, minimal colourful CLI card
+└── README.md            # Clean flow: Name → Your space → Tech stack → CLI
