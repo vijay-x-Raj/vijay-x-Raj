@@ -1,11 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg" />
-  <img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj" />
-</picture>
+<img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj" />
 
 <br/>
 
-<!-- ✏️ YOUR SPACE — replace the placeholder below with your intro, notes, or highlights -->
+<!-- ✏️ YOUR SPACE — write your intro, notes, or highlights below -->
 
 Write your intro here — what you're exploring, building, or currently focused on.
 
@@ -19,13 +16,30 @@ Write your intro here — what you're exploring, building, or currently focused 
 
 ### Stack
 
-| | |
-| :--- | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/> <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++"/> <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQL"/> |
-| **Data & ML** | <img src="https://img.shields.io/badge/Polars-161B22?style=flat-square&logo=polars&logoColor=CD792C" alt="Polars"/> <img src="https://img.shields.io/badge/DuckDB-161B22?style=flat-square&logo=duckdb&logoColor=FFF000" alt="DuckDB"/> <img src="https://img.shields.io/badge/Apache_Arrow-161B22?style=flat-square&logo=apache&logoColor=D22128" alt="Apache Arrow"/> <img src="https://img.shields.io/badge/%20-LightGBM-161B22?style=flat-square&labelColor=22C55E" alt="LightGBM"/> <img src="https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/> <img src="https://img.shields.io/badge/%20-ChromaDB-161B22?style=flat-square&labelColor=A78BFA" alt="ChromaDB"/> |
-| **Web & APIs** | <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"/> <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/> <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/> |
-| **Infra** | <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/> <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/> <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git"/> <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel"/> |
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="26" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="26" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="26" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="26" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/polars/CD792C" height="26" alt="Polars" title="Polars" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/duckdb/FFF000" height="26" alt="DuckDB" title="DuckDB" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/apache/D22128" height="26" alt="Apache Arrow" title="Apache Arrow" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="26" alt="scikit-learn" title="scikit-learn" />
+</p>
 
-<br/>
+<p>
+  <img src="https://cdn.simpleicons.org/fastapi/009688" height="26" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/61DAFB" height="26" alt="React" title="React" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/E6EDF3" height="26" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="26" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="26" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="26" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/FCC624" height="26" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="26" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="26" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vercel/E6EDF3" height="26" alt="Vercel" title="Vercel" />
+</p>
 
-<img src="./assets/cli.svg" width="540" alt="Vijay Raj CLI summary" />
+<sub>Also working with: <code>LightGBM</code> · <code>ChromaDB</code> · <code>SHAP</code> · <code>SQL</code></sub>
+
+<br/><br/>
