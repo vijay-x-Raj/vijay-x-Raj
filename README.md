@@ -1,8 +1,6 @@
 # Vijay Raj
 
-> Building local-first data tooling, applied ML pipelines, and fast backend systems.
-
-<sub>Computer Science undergrad &nbsp;·&nbsp; Open-source contributor to [Wagtail](https://github.com/wagtail/wagtail) &amp; [Gradio](https://github.com/gradio-app/gradio) &nbsp;·&nbsp; India</sub>
+> I’m building AI systems that learn from real security tests and help defenders decide what to change.
 
 <br />
 
