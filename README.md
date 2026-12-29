@@ -1,20 +1,17 @@
-<img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj" />
-
-<br/>
-
-<!-- ✏️ YOUR SPACE — write your intro, notes, or highlights below -->
-
-Write your intro here — what you're exploring, building, or currently focused on.
+<center>
+  <img src="./assets/name-dark.svg" width="100%" alt="Vijay Raj"/>
+</center>
+I’m building AI systems that learn from real security tests and help defenders decide what to change.
 
 <p>
   <a href="https://linkedin.com/in/vijayraj28">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    LinkedIn
+  </a>•
   <a href="mailto:code.vijay.raj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+    Email
+  </a>•
   <a href="https://github.com/vijay-x-Raj?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    GitHub
   </a>
 </p>
 
@@ -60,5 +57,3 @@ Write your intro here — what you're exploring, building, or currently focused 
 </p>
 
 <br/>
-
-<img src="./assets/cli.svg" width="540" alt="Vijay Raj CLI summary" />
