@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-light.svg" />
 </picture>
 
 <br/>
